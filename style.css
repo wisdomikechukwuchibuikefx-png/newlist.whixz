@@ -1,0 +1,82 @@
+body {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+h1 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.title-blue {
+    color: blue;
+}
+
+.title-alert {
+    color: rgb(218, 13, 23);
+}
+
+.title-violet {
+    color: blueviolet;
+}
+
+.title-green-dark {
+    color: rgb(5, 104, 71);
+}
+
+.title-indigo {
+    color: rgb(51, 23, 211);
+}
+
+.title-lime {
+    color: rgb(62, 214, 15);
+}
+
+.title-magenta {
+    color: rgb(180, 11, 152);
+}
+
+.title-red {
+    color: rgb(214, 15, 15);
+}
+
+.title-cyan {
+    color: rgb(15, 214, 214);
+}
+
+.title-purple {
+    color: rgb(214, 15, 214);
+}
+
+.title-yellow {
+    color: rgb(214, 214, 15);
+}
+
+.title-teal {
+    color: rgb(15, 214, 15);
+}
+
+.title-blue2 {
+    color: rgb(15, 15, 214);
+}
+
+.breadcrumb-custom {
+    --bs-breadcrumb-divider: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='%236c757d'/%3E%3C/svg%3E");
+}
+
+.progress-thin {
+    height: 1px;
+}
+
+.progress-tall {
+    height: 20px;
+}
+
+.alert-placeholder {
+    margin-bottom: 1rem;
+}
+
+.card-container {
+    margin-bottom: 2rem;
+}
